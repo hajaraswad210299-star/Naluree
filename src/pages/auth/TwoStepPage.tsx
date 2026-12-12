@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ClipboardEvent, type FormEvent, type 
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { Icon, useToast } from '../../components/ui';
 import { demoAccount } from '../../data/auth';
-import { authActions, useAuthState } from '../../lib/authStore';
+import { authActions } from '../../lib/authStore';
 import { settingsOf, useProgressState } from '../../lib/progressStore';
 import { AuthHeader, AuthLayout, AuthPrompt, Checkbox, Helper, TextField } from './AuthLayout';
 import type { SignInHandoff } from './SignInPage';
@@ -19,7 +19,6 @@ export function TwoStepPage() {
 function TwoStepForm({ handoff }: { handoff: SignInHandoff }) {
   const navigate = useNavigate();
   const toast = useToast();
-  const auth = useAuthState();
   const { profile } = settingsOf(useProgressState());
   const [digits, setDigits] = useState<string[]>(() => Array(LENGTH).fill(''));
   const [mode, setMode] = useState<'app' | 'backup'>('app');
@@ -32,7 +31,7 @@ function TwoStepForm({ handoff }: { handoff: SignInHandoff }) {
   useEffect(() => {
     if (hinted.current) return;
     hinted.current = true;
-    toast(`Demo authenticator code: ${demoAccount.authenticatorCode}`);
+    toast(`Demo: any ${LENGTH}-digit code works.`);
     boxes.current[0]?.focus();
   }, [toast]);
 
@@ -69,23 +68,16 @@ function TwoStepForm({ handoff }: { handoff: SignInHandoff }) {
   const submit = (event: FormEvent) => {
     event.preventDefault();
     if (mode === 'backup') {
-      const code = normalizeBackup(backup);
-      const match = demoAccount.backupCodes.find((c) => normalizeBackup(c) === code);
-      if (!code) return setError('Enter one of your backup codes');
-      if (!match) return setError("That backup code isn't valid. Check for typos and try again.");
-      if (auth.usedBackupCodes.includes(match)) return setError('That backup code was already used. Each code works once.');
-      return complete(match);
+      // Demo: any backup code is accepted.
+      if (!normalizeBackup(backup)) return setError('Enter one of your backup codes');
+      return complete();
     }
     const code = digits.join('');
     if (code.length < LENGTH) {
       setError(`Enter all ${LENGTH} digits`);
       return focusBox(digits.findIndex((d) => !d));
     }
-    if (code !== demoAccount.authenticatorCode) {
-      setError("That code didn't work. Check your app for the latest code.");
-      setDigits(Array(LENGTH).fill(''));
-      return focusBox(0);
-    }
+    // Demo: any complete code is accepted.
     complete();
   };
 
@@ -93,7 +85,7 @@ function TwoStepForm({ handoff }: { handoff: SignInHandoff }) {
     setError(null);
     if (mode === 'app') {
       setMode('backup');
-      toast(`Demo backup codes: ${demoAccount.backupCodes.filter((c) => !auth.usedBackupCodes.includes(c)).join(', ') || 'all used'}`);
+      toast('Demo: any backup code works.');
     } else setMode('app');
   };
 

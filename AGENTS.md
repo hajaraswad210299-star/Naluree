@@ -75,7 +75,8 @@ Data lives in:
 - Getting started: the checklist comes from `setupChecklistOf()` in `progressStore`. Step 3 is done after any paid or free catalog order. Step 4 is ticked when you press its Start button (it opens `/calendar`), because Join only opens at certain real times. Step 5 is done once a learning goal is saved (`/progress/goal`). When all 5 are done, the normal dashboard returns.
 - The tour starts automatically the first time. Skip, Esc or Finish saves `onboarding.tourDoneAt`; "Take a quick tour" opens it again. To view it: set `naluree.progress` to `{"onboarding":{"role":"switcher","interests":["Data","Design"],"completedAt":1}}` and reload.
 - Known gap: the SQL for Analysts card shows "Data" (its category in the catalog data), while the design shows "Engineering".
-- Demo test values are in `src/data/auth.ts`: password, authenticator code, backup codes. Toasts show the code and backup codes on the 2FA screen.
+- Demo test values are in `src/data/auth.ts` (password). The 2FA screen accepts **any** 6-digit code and any backup code (it is a demo).
+- Deploy: Vercel (naluree.vercel.app). `vercel.json` rewrites every path to `index.html` so deep links like `/onboarding/profile` load the SPA.
 
 ## Next pages (not started; these routes still show `PlaceholderPage`)
 
