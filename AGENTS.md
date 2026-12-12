@@ -9,7 +9,7 @@ The user writes in Indonesian. Reply in Indonesian.
 - Vite 8, React 19, TypeScript, react-router-dom v7 (`createBrowserRouter` in `src/main.tsx`). Plain CSS only: **no Tailwind**, no UI library.
 - Dev server: `npm run dev` → http://localhost:5173
 - Type check: `npx tsc -p .`. Build: `npx vite build`. Both must pass before you finish.
-- This folder is not a git repo, so nothing gets committed.
+- Git repo with remote `origin` = https://github.com/hajaraswad210299-star/Naluree (branch `main`). Commit or push only when the user asks.
 
 ## Conventions (follow these)
 

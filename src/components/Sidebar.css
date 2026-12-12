@@ -163,6 +163,10 @@
 }
 .account__avatar {
   flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
   background: var(--color-bg-subtle);
 }
 .account__stack {
