@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="32" viewBox="0 0 24 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Bar / Fri">
+<g clip-path="url(#clip0_0_100)">
+<rect width="24" height="32" rx="12" fill="#4C7DF0"/>
+<path id="Hatch" opacity="0.35" d="M0 0L-32 32M6 0L-26 32M12 0L-20 32M18 0L-14 32M24 0L-8 32M30 0L-2 32M36 0L4 32M42 0L10 32M48 0L16 32M54 0L22 32" stroke-width="2" stroke="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_100">
+<rect width="24" height="32" rx="12" fill="white"/>
+</clipPath>
+</defs>
+</svg>

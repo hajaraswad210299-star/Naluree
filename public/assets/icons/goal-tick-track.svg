@@ -1,0 +1,70 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="370" height="26" viewBox="0 0 370 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Tick track">
+<rect id="Tick" x="3" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_2" x="11" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_3" x="19" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_4" x="27" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_5" x="35" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_6" x="43" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_7" x="51" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_8" x="59" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_9" x="67" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_10" x="75" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_11" x="83" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_12" x="91" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_13" x="100" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_14" x="108" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_15" x="116" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_16" x="124" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_17" x="132" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_18" x="140" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_19" x="148" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_20" x="156" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_21" x="164" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_22" x="172" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_23" x="180" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_24" x="188" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_25" x="196" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_26" x="204" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_27" x="212" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_28" x="220" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_29" x="228" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_30" x="236" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_31" x="244" y="4" width="2" height="14" rx="1" fill="#111113"/>
+<rect id="Tick_32" x="252" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_33" x="260" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_34" x="268" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_35" x="277" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_36" x="285" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_37" x="293" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_38" x="301" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_39" x="309" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_40" x="317" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_41" x="325" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_42" x="333" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_43" x="341" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_44" x="349" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_45" x="357" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<rect id="Tick_46" x="365" y="4" width="2" height="14" rx="1" fill="#E6E6EA"/>
+<g id="Marker" filter="url(#filter0_dd_0_1136)">
+<circle cx="249" cy="11" r="6" fill="white" stroke-width="4" stroke="#111113"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_dd_0_1136" x="236" y="0" width="26" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.067 0 0 0 0 0.067 0 0 0 0 0.075 0 0 0 0.04 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1136"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="erode" in="SourceAlpha" result="effect2_dropShadow_0_1136"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="3"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.067 0 0 0 0 0.067 0 0 0 0 0.075 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_0_1136" result="effect2_dropShadow_0_1136"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_0_1136" result="shape"/>
+</filter>
+</defs>
+</svg>

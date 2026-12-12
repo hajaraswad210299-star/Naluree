@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="34" height="14" viewBox="0 0 34 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Segment / Completed">
+<g clip-path="url(#clip0_0_88)">
+<rect width="34" height="14" rx="4" fill="#A3CF3B"/>
+<path id="Hatch" opacity="0.35" d="M0 0L-14 14M6 0L-8 14M12 0L-2 14M18 0L4 14M24 0L10 14M30 0L16 14M36 0L22 14M42 0L28 14M48 0L34 14" stroke-width="2" stroke="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_88">
+<rect width="34" height="14" rx="4" fill="white"/>
+</clipPath>
+</defs>
+</svg>

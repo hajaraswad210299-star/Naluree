@@ -1,0 +1,160 @@
+/* Naluree design tokens — values taken from the Figma kit variables (Bright theme). */
+:root {
+  /* Typography */
+  --font-family-base: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  --font-size-h2: 30px;
+  --font-line-height-h2: 38px;
+  --font-letter-spacing-h2: -1px;
+  --font-size-h3: 24px;
+  --font-line-height-h3: 32px;
+  --font-letter-spacing-h3: -0.5px;
+  --font-size-h4: 20px;
+  --font-line-height-h4: 28px;
+  --font-letter-spacing-h4: -0.25px;
+  --font-size-h5: 16px;
+  --font-line-height-h5: 24px;
+  --font-letter-spacing-h5: 0px;
+  --font-size-body: 14px;
+  --font-line-height-body: 22px;
+  --font-letter-spacing-body: 0px;
+  --font-size-body-sm: 12px;
+  --font-line-height-body-sm: 20px;
+  --font-letter-spacing-body-sm: 0px;
+  --font-size-label: 14px;
+  --font-line-height-label: 20px;
+  --font-letter-spacing-label: 0px;
+  --font-size-label-sm: 12px;
+  --font-line-height-label-sm: 16px;
+  --font-letter-spacing-label-sm: 0.2px;
+  --font-size-caption: 12px;
+  --font-line-height-caption: 16px;
+  --font-letter-spacing-caption: 0.2px;
+  --font-size-button: 14px;
+  --font-line-height-button: 20px;
+  --font-letter-spacing-button: 0px;
+
+  /* Spacing */
+  --space-0: 0px;
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-2-5: 10px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-24: 96px;
+  --size-control-sm: 32px;
+
+  /* Radius */
+  --radius-bar: 6px;
+  --radius-md: 8px;
+  --radius-mid: 10px;
+  --radius-1: 4px;
+  --radius-xs: 4px;
+  --radius-lg: 12px;
+  --radius-bubble: 14px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-3xl: 24px;
+  --radius-full: 999px;
+
+  /* Colors — surfaces */
+  --color-bg-page: #f2f2f4;
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #f6f6f8;
+  --color-bg-inverse: #111113;
+  --nav-active: #e7e7eb;
+  --bg-dark: #1c1c1f;
+  --bg-dark-raised: #2e2e33;
+  --bg-dark-raised-strong: #3d3d43;
+
+  /* Colors — text */
+  --color-text-primary: #111113;
+  --color-text-secondary: #5c5e66;
+  --color-text-tertiary: #6c6f79;
+  --color-text-disabled: #babcc3;
+  --color-text-inverse: #ffffff;
+  --color-text-link: #2563eb;
+  --text-on-dark: #ffffff;
+  --text-on-dark-muted: #a1a1aa;
+
+  /* Colors — borders */
+  --color-border-default: #e6e6ea;
+  --color-border-subtle: #eeeef1;
+  --color-action-disabled: #f1f1f3;
+
+  /* Colors — actions */
+  --color-action-primary: #2563eb;
+  --color-action-primary-hover: #1d4ed8;
+  --color-action-on-primary: #ffffff;
+  --color-action-secondary: #ffffff;
+
+  /* Colors — semantic */
+  --color-semantic-success-bg: #eaf7ee;
+  --color-semantic-success-border: #cdebd7;
+  --color-semantic-success-solid: #15803d;
+  --color-semantic-error-bg: #fdeeee;
+  --color-semantic-error-border: #f7d2d2;
+  --color-semantic-error-solid: #dc2626;
+  --color-semantic-error-fg: #c81e1e;
+  --color-semantic-warning-solid: #f59e0b;
+  --color-semantic-warning-fg: #b45309;
+  --color-border-strong: #929397;
+  --color-semantic-info-bg: #ecf3ff;
+  --color-semantic-info-border: #cfe0fd;
+  --color-semantic-info-fg: #2563eb;
+  --color-brand-primary-subtle: #eaf0ff;
+  --color-semantic-success-fg: #15803d;
+
+  /* Colors — chart */
+  --color-chart-1: #4c7df0;
+  --color-chart-2: #b58af0;
+  --color-chart-3: #f5c542;
+  --color-chart-4: #a3cf3b;
+  --color-chart-5: #f472b6;
+  --color-chart-track: #f0f0f3;
+
+  /* Colors — accents */
+  --accent-lime-base: #b6f36a;
+  --accent-lime-base-text: #1f3a08;
+  --color-accent-lime-subtle: #f4f8e0;
+  --color-accent-lime-text: #4d7c0f;
+  --accent-lilac-subtle: #f4edfd;
+  --accent-lilac-text: #7e3fd1;
+  --accent-yellow-subtle: #fef7dd;
+  --accent-yellow-text: #a16207;
+  --color-accent-cyan-subtle: #e6f8fb;
+  --color-accent-cyan-text: #0e7490;
+  --color-accent-teal-subtle: #e3f8f4;
+  --color-accent-orange-subtle: #fff1e6;
+  --color-accent-orange-text: #c2410c;
+  --color-catalog-warm-border: #fbd69f;
+  --color-accent-violet-subtle: #f1ecfe;
+  --color-accent-violet-text: #6d28d9;
+  --color-accent-pink-subtle: #fdecf5;
+  --color-accent-pink-text: #be185d;
+  --accent-blue-subtle: #eaf0ff;
+  --accent-teal-subtle: #e4faf6;
+  --accent-blue-text: #1d4ed8;
+
+  /* Overlays */
+  --overlay-track-inverse: rgba(255, 255, 255, 0.14);
+  --overlay-modal-strong: rgba(17, 17, 19, 0.4);
+  --overlay-glass: rgba(255, 255, 255, 0.72);
+
+  /* Elevation */
+  --elevation-xs: 0px 1px 2px rgba(17, 17, 19, 0.06);
+  --elevation-sm: 0px 1px 2px rgba(17, 17, 19, 0.04), 0px 2px 6px -1px rgba(17, 17, 19, 0.08);
+  --elevation-md: 0px 2px 4px rgba(17, 17, 19, 0.04), 0px 6px 16px -4px rgba(17, 17, 19, 0.12);
+  --elevation-lg: 0px 4px 8px rgba(17, 17, 19, 0.06), 0px 16px 32px -8px rgba(17, 17, 19, 0.18);
+  --elevation-overlay: 0px 12px 32px rgba(0, 0, 0, 0.2);
+}
